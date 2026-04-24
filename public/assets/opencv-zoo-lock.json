@@ -1,0 +1,24 @@
+{
+  "opencvZoo": {
+    "repo": "opencv/opencv_zoo",
+    "commit": "39a1451d0f9b23fc4ebaed06a277127efa0374d0"
+  },
+  "opencvFaceDetectorImplementation": {
+    "source": "opencv/modules/objdetect/src/face_detect.cpp",
+    "url": "https://codebrowser.dev/opencv/opencv/modules/objdetect/src/face_detect.cpp.html"
+  },
+  "yunetModel": {
+    "filename": "face_detection_yunet_2023mar.onnx",
+    "sha256": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
+    "sourceUrl": "https://huggingface.co/opencv/opencv_zoo/resolve/39a1451d0f9b23fc4ebaed06a277127efa0374d0/models/face_detection_yunet/face_detection_yunet_2023mar.onnx",
+    "downloadedSha256": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4"
+  },
+  "fixtures": [
+    {
+      "filename": "largest_selfie.jpg",
+      "sha256": "ab8413ad9bb4f53068f4fb63c6747e5989991dd02241c923d5595b614ecf2bf6",
+      "sourceUrl": "https://huggingface.co/opencv/opencv_zoo/resolve/39a1451d0f9b23fc4ebaed06a277127efa0374d0/models/face_detection_yunet/example_outputs/largest_selfie.jpg"
+    }
+  ],
+  "lastFetchedAt": "2026-04-19T19:27:25.232Z"
+}
